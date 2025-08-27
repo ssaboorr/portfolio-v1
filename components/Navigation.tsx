@@ -13,12 +13,15 @@ export default function Navigation({ activeSection, onNavClick }: NavigationProp
 
   useEffect(() => {
     const handleScroll = () => {
+      if (typeof window === 'undefined') return
       const scrollTop = window.scrollY
       setIsScrolled(scrollTop > 50)
     }
 
-    window.addEventListener("scroll", handleScroll, { passive: true })
-    return () => window.removeEventListener("scroll", handleScroll)
+    if (typeof window !== 'undefined') {
+      window.addEventListener("scroll", handleScroll, { passive: true })
+      return () => window.removeEventListener("scroll", handleScroll)
+    }
   }, [])
 
   return (

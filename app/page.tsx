@@ -38,13 +38,16 @@ export default function Home() {
 
   useEffect(() => {
     const handleScroll = () => {
+      if (typeof window === 'undefined') return
       const currentScrollY = window.scrollY
       setScrollDirection(currentScrollY > lastScrollY ? "down" : "up")
       setLastScrollY(currentScrollY)
     }
 
-    window.addEventListener("scroll", handleScroll, { passive: true })
-    return () => window.removeEventListener("scroll", handleScroll)
+    if (typeof window !== 'undefined') {
+      window.addEventListener("scroll", handleScroll, { passive: true })
+      return () => window.removeEventListener("scroll", handleScroll)
+    }
   }, [lastScrollY])
 
   useEffect(() => {

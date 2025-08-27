@@ -95,7 +95,7 @@ const HeroSection = () => {
               transition={{ duration: 0.6, delay: 0.3 }}
               className="text-[#2C3E50] text-xl leading-relaxed"
             >
-              With a strong focus on creative development, digital stories are crafted to engage. Expertise in interactive animations and detailed design enables the creation of websites that stand out.
+             Hi, Im , a Full Stack Developer with 4 years of experience specializing in building scalable and high-performance web and mobile applications using React.js, React Native,Node js  and JavaScript.
             </motion.p>
             
             <motion.p 
@@ -104,8 +104,7 @@ const HeroSection = () => {
               transition={{ duration: 0.6, delay: 0.5 }}
               className="text-[#2C3E50] text-xl leading-relaxed"
             >
-              Specializing in impressive online experiences, clients receive tailored solutions to elevate their digital
-              presence. Each project aims to capture attention and engage audiences effectively.
+             I have a strong foundation in creating responsive, user-friendly interfaces, optimizing performance, and working with REST APIs. Throughout my career, I have collaborated with cross-functional teams to develop and maintain complex applications, ensuring a seamless user experience.
             </motion.p>
             
             <motion.p 
