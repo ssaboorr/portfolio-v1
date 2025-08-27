@@ -77,7 +77,7 @@ const ContactSection = () => {
 
                         <div className="text-[#2C3E50] text-sm">
                           <div>info@abdussaboor.com</div>
-                          <div>+31 (0)628839393</div>
+                          <div>+971 50 738 6763</div>
                         </div>
                       </div>
 

@@ -37,7 +37,7 @@ const HeroSection = () => {
           {/* Phone Number */}
           <div className="text-[#2C3E50] text-sm font-medium">
             
-            +31 (0)6 28839393</div>
+           +971 50 738 6763</div>
           
           {/* Description */}
           <div className="text-[#2C3E50] text-sm italic max-w-xs">
